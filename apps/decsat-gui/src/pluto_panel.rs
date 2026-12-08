@@ -77,7 +77,7 @@ impl PlutoUi {
 /// 6.8 MS/s of 16-bit IQ (about 13 with Tezuka's 8-bit); a Pluto+ on Gigabit
 /// Ethernet much more.
 const RATES_MSPS: [f64; 13] = [
-    0.5, 1.0, 2.0, 2.5, 4.0, 5.0, 6.0, 8.0, 10.0, 12.0, 16.0, 20.0, 30.72,
+    0.5, 1.0, 2.0, 2.5, 4.0, 5.0, 6.0, 8.0, 10.0, 12.0, 16.0, 20.0, 30.72, 32.0, 36.0,
 ];
 
 const URI_HELP: &str = "auto: USB if a Pluto is plugged in, else the network at 192.168.2.1.\n\
