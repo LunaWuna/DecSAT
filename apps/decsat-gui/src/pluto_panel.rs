@@ -76,8 +76,8 @@ impl PlutoUi {
 /// Rates offered in the window, MS/s. A plain Pluto's USB 2.0 carries about
 /// 6.8 MS/s of 16-bit IQ (about 13 with Tezuka's 8-bit); a Pluto+ on Gigabit
 /// Ethernet much more.
-const RATES_MSPS: [f64; 16] = [
-    0.5, 1.0, 2.0, 2.5, 4.0, 5.0, 6.0, 8.0, 10.0, 12.0, 16.0, 20.0, 30.72, 32.0, 36.0, 38.0,
+const RATES_MSPS: [f64; 18] = [
+    0.5, 1.0, 2.0, 2.5, 4.0, 5.0, 6.0, 8.0, 10.0, 12.0, 16.0, 20.0, 30.72, 32.0, 33, 35, 36.0, 38.0,
 ];
 
 const URI_HELP: &str = "auto: USB if a Pluto is plugged in, else the network at 192.168.2.1.\n\
